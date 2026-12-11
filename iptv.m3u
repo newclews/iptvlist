@@ -232,7 +232,7 @@ http://168.205.87.198:8555/live/1355/123456/346.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", HTO KIDS
 https://cdn-5.nxplay.com.br/HTO_KIDS/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY KIDS
-http://45.162.64.114/DISCOVERYKIDS/index.m3u8
+http://45.185.15.154:9080/stream/8/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png", TV RA TIM BUM
 http://168.205.87.198:8555/live/1355/123456/284.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", TOONCAST
@@ -270,7 +270,7 @@ https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SFT COMBAT
 https://hrm-sftc-samsungtvplus-br.otteravision.com/hrm/sftc_h265/sftc_h265_720p_high.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", COMBATE
-http://46.151.196.223:14468
+http://45.185.15.154:9080/stream/34/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", GP TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16499
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", N SPORTS
@@ -282,7 +282,7 @@ http://168.205.87.198:8555/live/1355/123456/309.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", X SPORTS 2
 https://pb-r54iiecsw1gj5.akamaized.net/Video1_4.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", BAND SPORTS
-http://45.162.64.114/BAND_SPORTS/index.m3u8
+http://45.185.15.154:9080/stream/46/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SPORTV 1
 http://45.185.15.154:9080/stream/15/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SPORTV 2
