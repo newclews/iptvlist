@@ -48,9 +48,9 @@ https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Canal_Gov_Logo.png/640px-Canal_Gov_Logo.png", CANAL GOV
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://listaiptv.gratis/logos/imagens/band.png", BAND SP
-https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist-720p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjExOTNjZmFlLTBjNTctNGZjOC05MDY0LTNiYjA3NWM1NDExMSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5NTYzNDczOSwibmJmIjoxNzk1NjM0NzM5LCJleHAiOjE3OTgyMjY3MzksInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6IjExOTNjZmFlLTBjNTctNGZjOC05MDY0LTNiYjA3NWM1NDExMSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.yeERlEZl-AIyDF1aLK-KZqIgIsK9o5DtFfbXHodFlFY&uid=1193cfae-0c57-4fc8-9064-3bb075c54111
+https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist-720p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVkMDk1YTZlLWViNTAtNDJlMi1iNGZhLTBjMzJiMjFkZjJlYyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODQ0NzQ1MywibmJmIjoxNzk4NDQ3NDUzLCJleHAiOjE4MDEwMzk0NTMsInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6IjVkMDk1YTZlLWViNTAtNDJlMi1iNGZhLTBjMzJiMjFkZjJlYyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.YH9bsQptpdjZeEw3SzOoapPi3qQGQjPRrhDBsXFKvKs&uid=5d095a6e-eb50-42e2-b4fa-0c32b21df2ec
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://logodownload.org/wp-content/uploads/2014/02/band-logo-tv.png", BAND RJ
-https://hqf6tcxuhk.singularcdn.net.br/live/0194f211-4229-749f-a47e-58f819471024/s1/playlist-720p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjExOTNjZmFlLTBjNTctNGZjOC05MDY0LTNiYjA3NWM1NDExMSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5NTYzNDY0OSwibmJmIjoxNzk1NjM0NjQ5LCJleHAiOjE3OTgyMjY2NDksInVyaV9zdWIiOiIvMDE5NGYyMTEtNDIyOS03NDlmLWE0N2UtNThmODE5NDcxMDI0LyIsInVpZCI6IjExOTNjZmFlLTBjNTctNGZjOC05MDY0LTNiYjA3NWM1NDExMSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.R5ar8c3VbSqZRUXSsvQxfyBZVu3rHhK0x79I93pBXgE&uid=1193cfae-0c57-4fc8-9064-3bb075c54111
+https://cdn-6.nxplay.com.br/BAND_RJ/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://i.imgur.com/RzxWGrz.png", SBT SP
 https://aovivo.maissbt.com/channel.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://i.imgur.com/RzxWGrz.png", SBT RJ
@@ -214,9 +214,9 @@ https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", KIDS CARTOON
 http://168.205.87.198:8555/live/1355/123456/299.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", CARTOON NETWORK
-hhttps://cdn-5.nxplay.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/CARTOON_NETWORK/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", CARTOONITO
-https://cdn-5.nxplay.com.br/CARTOONITO/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/CARTOONITO/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", FOX KIDS
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", GLOOB
@@ -240,9 +240,9 @@ https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", CHESPIRITO
 http://168.205.87.198:8555/live/1355/123456/306.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", HALLO ANIME
-https://cdn-5.nxplay.com.br/HALLOANIME/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HALLOANIME/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", ADULT SWIM
-https://cdn-5.nxplay.com.br/ADULT_SWIN/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/ADULT_SWIN/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://geekdot.live/wp-content/uploads/2022/10/logogkd22branca.png", GEEKDOT TV
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SATO PLUS
@@ -260,7 +260,7 @@ https://amg26188-amg26188c2-amgplt0026.playout.now3.amagi.tv/playlist/amg26188-a
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", CANAL RURAL (ALT)
 http://168.205.87.198:8555/live/1355/123456/312.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", AGROMAIS
-https://cdn-5.nxplay.com.br/AGRO_MAIS/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/AGRO_MAIS/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", AGRO CANAL
 https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", FISH TV
