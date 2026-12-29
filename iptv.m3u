@@ -228,7 +228,7 @@ https://bob.x1colegal.com/hls/stream.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", BOX KIDS
 http://168.205.87.198:8555/live/1355/123456/346.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", HTO KIDS
-https://cdn-5.nxplay.com.br/HTO_KIDS/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HTO_KIDS/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY KIDS
 http://45.185.15.154:9080/stream/8/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png", TV RA TIM BUM
@@ -314,7 +314,7 @@ https://cc-gilgbjhgo02wm.akamaized.net/Caze_TV.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SPORTY NET
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/fe87ffbfed544016861c529f5324cfb4/manifest_abr/6dd3e5d0-e868-4001-b8fa-d11515276636/946cafd578f628eba5b742ec27dd1e98/0.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", HALLO MUSIC
-https://cdn-5.nxplay.com.br/HALLOMUSIC/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HALLOMUSIC/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" aspect-ratio="original", AFROBEATS
 https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TIKTOK BRASIL
@@ -432,9 +432,9 @@ http://168.205.87.198:8555/live/1355/123456/344.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", PRIME BOX
 http://170.83.49.66:8083/PRIMEBOXBRASILHD/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", UP CHANNEL
-https://cdn-5.nxplay.com.br/UPCHANNEL/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/UPCHANNEL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", YES LIFE
-https://cdn-5.nxplay.com.br/LIFE/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/LIFE/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", GNT
 http://79.127.238.228:14402
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", GNT (ALT)
@@ -450,47 +450,47 @@ https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Tastemade/TastemadeHome_BR/1080p
 #EXTINF:0 type="stream" group-title="TV AO VIVO", CANAL BRASIL
 http://79.127.243.211:14573/_.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", HALLO BRASIL
-https://cdn-5.nxplay.com.br/HALLOBRASIL/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HALLOBRASIL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", INSPIRE
-https://cdn-5.nxplay.com.br/INSPIRE/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/INSPIRE/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", ARTE 1
-https://cdn-5.nxplay.com.br/ARTE1/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/ARTE1/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", HALLO DOC
-https://cdn-5.nxplay.com.br/HALLODOC/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HALLODOC/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", URBAN DOCS
 http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", SÓPLAY POLICIAL
-https://cdn-3.nxplay.com.br/SOPLAY_POLICIAL/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/SOPLAY_POLICIAL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", HISTORY 1
-https://cdn-5.nxplay.com.br/HISTORY/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HISTORY/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", HISTORY 1 (ALT)
 https://megaflix.mgfiles.lat/cc13c1734b1bb80b512e88ed402d1af8/file.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", HISTORY 2
-https://cdn-5.nxplay.com.br/HISTORY_2/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HISTORY_2/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", ANIMAL PLANET
-https://cdn-5.nxplay.com.br/ANIMAL_PLANET/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/ANIMAL_PLANET/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY CHANNEL
-https://cdn-5.nxplay.com.br/DISCOVERY_CHANNEL/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_CHANNEL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY CHANNEL (ALT)
 https://cdn-sp2.satlabscloud.com.br/DISCOVERY_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY THEATER
-https://cdn-5.nxplay.com.br/DISCOVERY_THEATER/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_THEATER/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY H&H
-https://cdn-5.nxplay.com.br/DISCOVERY_HH/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_HH/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY SCIENCE
-https://cdn-5.nxplay.com.br/DISCOVERY_SCIENCE/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY ID
-https://cdn-5.nxplay.com.br/DISCOVERY_ID/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_ID/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY WORLD
-https://cdn-5.nxplay.com.br/DISCOVERY_WORLD/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_WORLD/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", DISCOVERY TURBO
-https://cdn-5.nxplay.com.br/DISCOVERY_TURBO/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", URBAN DRIVE
 http://200.194.238.229:8383/live/urbanturbo/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", RACER BRASIL
 https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TLC
-https://cdn-5.nxplay.com.br/TLC_BR/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/TLC_BR/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://images.samsung.com/is/image/samsung/assets/br/tvs/smart-tv/channel-list/Samsung-Sony-One-Shark-Tank-BrasilType-B_-1x1-Circles-1000x1000.png", SONY ONE SHARK TANK
 https://spt-sonyonesharktankbrasil-1-br.samsung.wurl.tv/3000.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SONY ONE CLASSICS
@@ -498,11 +498,11 @@ https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/3000.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://images.samsung.com/is/image/samsung/assets/br/tvs/smart-tv/channel-list/SONYEMOCOESType-B_-1x1-Circles-476x476AngelaSuarez.png", SONY ONE EMOÇÕES
 https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/3000.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", SONY CHANNEL
-https://cdn-5.nxplay.com.br/SONY_CHANNEL/tracks-v2a1/mono.m3u8
+https://cdn-6.nxplay.com.br/SONY_CHANNEL/tracks-v2a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", SONY MOVIES
-https://cdn-5.nxplay.com.br/SONY_MOVIES/tracks-v2a1/mono.m3u8
+https://cdn-6.nxplay.com.br/SONY_MOVIES/tracks-v2a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", HTO FILMES
-https://cdn-5.nxplay.com.br/HTO_FILMES/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HTO_FILMES/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", CINE NACIONAIS
 https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", CINE AÇÃO
@@ -542,17 +542,17 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-moviespherebr
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", URBAN MOVIES
 http://200.194.238.229:8383/live/urbanmovies/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", URBAN RETRÔ
-https://cdn-5.nxplay.com.br/URBAN_RETRO/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/URBAN_RETRO/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", ENTRETENDO
-https://cdn-5.nxplay.com.br/ENTRETENDO/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/ENTRETENDO/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", HALLO MOVIES
-https://cdn-5.nxplay.com.br/HALLOMOVIES/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HALLOMOVIES/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", HALLO CLASSIC
-https://cdn-5.nxplay.com.br/HALLOCLASSIC/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HALLOCLASSIC/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", HALLO SÉRIES
-https://cdn-5.nxplay.com.br/HALLOSERIES/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/HALLOSERIES/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", BORA FILMES
-https://cdn-5.nxplay.com.br/BORAFILMES/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/BORAFILMES/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", COMEDY CENTRAL
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", COMEDY CLUB
@@ -566,7 +566,7 @@ http://79.127.238.228:14563
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", MEGAPIX
 http://45.185.15.154:9080/stream/61/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/2560px-Logo_Lifetime_2020.svg.png", LIFETIME
-https://cdn-5.nxplay.com.br/LIFE_TIME/tracks-v2a1/mono.m3u8
+https://cdn-6.nxplay.com.br/LIFE_TIME/tracks-v2a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", USA
 http://15.235.42.84:8088/rj-live/rj-live/600285.ts
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TV DIFUSÃO
@@ -574,13 +574,13 @@ https://tvdsite.acessaradios.com.br/tvdsite/tvdsite.stream/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TV J SID
 https://video05.logicahost.com.br/tvjsid/tvjsid/chunklist_w25182327.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A%26E-Network-Logo.svg/2560px-A%26E-Network-Logo.svg.png", A&E
-https://cdn-5.nxplay.com.br/AeE_BRASIL/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/AeE_BRASIL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", UNIVERSAL TV
 https://stream.s23-cloudfront-net.lat/8e8e8b142192ea65/universaltv.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", STUDIO UNIVERSAL
 https://stream.s23-cloudfront-net.lat/8e8e8b142192ea65/studiouniversal.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", AMC
-https://cdn-5.nxplay.com.br/AMC_BRASIL/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/AMC_BRASIL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SÓPLAY MOVIES
 https://origin-nxtv.b-cdn.net/SOPLAY_MOVIES/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", URBAN SÉRIES
@@ -590,17 +590,17 @@ http://200.194.238.229:8383/live/urbanretro/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TNT
 http://79.127.238.228:14629
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TNT 2
-https://cdn-5.nxplay.com.br/TNT/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/TNT/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", WARNER CHANNEL
-https://cdn-5.nxplay.com.br/WARNER_CHANNEL/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/WARNER_CHANNEL/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", WARNER CHANNEL 2
 http://79.127.238.228:14647
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SPACE
 http://170.83.49.66:8083/SPACEHD/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SPACE 2
-https://cdn-5.nxplay.com.br/SPACE/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/SPACE/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", FILM & ARTS
-https://cdn-5.nxplay.com.br/FILM_ARTS/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/FILM_ARTS/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TELECINE PREMIUM
 https://stream.mgfiles.lat/stream/014b319eb7a5c33c530874492f9fc32e/error.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TELECINE ACTION
@@ -677,7 +677,7 @@ https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", AGROMAIS (ALT)
 http://46.151.196.223:14077
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", BANDNEWS (ALT)
-https://cdn-5.nxplay.com.br/BAND_NEWS/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/BAND_NEWS/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", CNN BRASIL (ALT)
 https://d25usgadhphvwi.cloudfront.net/hls/stv-plus1920x1080/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", CNN BRASIL (ALT 2)
@@ -691,7 +691,7 @@ http://gerenciar.vivatele.com/viva_padrao/viva2384/1
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", GLOBO RJ 3
 https://cdn-sp2.satlabscloud.com.br/GLOBO_RIO/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", GLOBO RJ 4
-https://cdn-5.nxplay.com.br/GLOBO_RIO/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/GLOBO_RIO/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", GLOBO SP
 http://s2.micineovs.com/GLOBO/index.m3u8?token=16FOTt9Ae2m8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TV DIARIO
@@ -717,7 +717,7 @@ https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", RECORD RJ 2
 https://stream.s23-cloudfront-net.lat/8e8e8b142192ea65/recordrj.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", RECORD RJ 3
-https://cdn-5.nxplay.com.br/RECORD_RJ/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/RECORD_RJ/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", REDE SUPER
 http://168.205.87.198:8555/live/1355/123456/310.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", CANÇÃO NOVA 2
