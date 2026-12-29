@@ -264,7 +264,7 @@ https://cdn-6.nxplay.com.br/AGRO_MAIS/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", AGRO CANAL
 https://cdn-6.nxplay.com.br/AGRO_CANAL/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", FISH TV
-http://170.83.16.50/FISH_TV/index.m3u8
+https://63aedfd7.wurl.com/manifest/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTmV3Y28tRmlzaFRWX0hMUw/ad052a22-5970-4b16-9595-3e7606bb4c95/2.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", CANAL UOL
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", SFT COMBAT
