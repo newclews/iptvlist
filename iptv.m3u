@@ -115,8 +115,8 @@ https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/chunks.m3u8
 https://pop2.uniquetv.com.br/hls/uniquetv.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tvfloridausa.com/wp-content/uploads/2022/05/LOGO-SITE-NEW-BRANCA.png", TV FLORIDA
 https://srv6.zcast.com.br/tvfloridausa/tvfloridausa/playlist.m3u8
-#EXTINF:0 type="stream" group="TV AO VIVO" logo="" aspect-ratio="16:9", NERY TV
-https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
+#EXTINF:0 type="stream" group="TV AO VIVO" logo="" aspect-ratio="16:9", TV MAIS BRASIL
+https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", CANAL EDUCAÇÃO
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:0 type="stream" group="TV AO VIVO" logo="https://loga.net.br/wp-content/uploads/2020/03/196_Cinebrasil-TV-SD.png", CINE BRASIL
