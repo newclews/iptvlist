@@ -4,9 +4,9 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://www.camara.leg.br/tema/assets/images/imagens-compartilhamento/tv-camara.jpg", TV CÂMARA
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://assets.midiasimples.com.br/1603/tv_justica.png", TV JUSTIÇA
-http://170.83.16.50/TV_JUSTICA/index.m3u8
+http://186.219.52.187/tv_justica/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/Canal_Futura.png", CANAL FUTURA
-http://170.83.16.50/FUTURA/index.m3u8
+http://186.219.52.187/futura/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://ricardocostadigital.com.br/wp-content/uploads/2022/04/logo.png", REDE MAIS FAMÍLIA
 https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://back.ww-cdn.com/superstatic/version/1821384/iphone/1021/photo/navBar_titleImage@2x.png", TV SECULO 21
@@ -14,7 +14,7 @@ https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Rede_Vida_logo.png", REDE VIDA
 https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index_1.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://seeklogo.com/images/C/cancao-nova-logo-32E26101A3-seeklogo.com.png", CANÇAO NOVA
-http://45.162.64.114/CANCAO_NOVA/index.m3u8
+https://cdn-1.netplaygo.com.br/CANCAO_NOVA/tracks-v2a1/mono.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/pt/1/1e/Logotipo_da_TV_Aparecida.png", TV APARECIDA
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/TV_Aparecida/TV_Aparecida_BR/TV_Aparecidap1080.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="http://files.adventistas.org/noticias/pt/2014/12/Novo-Tempo-comeca-novo-programa-sobre-criacionismo.png", TV NOVO TEMPO
@@ -24,7 +24,7 @@ https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/pt/5/5d/Logo_CNT.png", CNT
 http://168.205.87.198:8555/live/1355/123456/303.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://m.media-amazon.com/images/I/61VyTMEJkpL.png", TV CIDADE 9
-https://video09.logicahost.com.br/tvcidade/tvcidade/playlist.m3u8
+https://video09.logicahost.com.br/tvcidade/tvcidade/main_stream.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://i.imgur.com/le7gs8M.png", TV METROPOLE
 https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/chunklist_w1432254016.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tcmhd.com.br/files/2020-12/1608743519_logo-tcm-10-hd.png?993794d440", TCM 10
@@ -66,7 +66,7 @@ https://cdn-6.nxplay.com.br/GLOBO_RIO/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/1/11/RedeTV%21_2019_logo.png", REDETV
 http://168.205.87.198:8555/live/1355/123456/289.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TVC RIO
-https://video05.logicahost.com.br/comunitariario/comunitariario/chunklist_w2033478351.m3u8
+https://sae11.playlist.ttvnw.net/v1/playlist/Cr0H_6tvHao5fA4WAyA3U9bk6usiDcD_4I_i2sTEy604Pzzp9hIRxaP877XrtjjLTFSuO-YxgUle2F7UfTeav0x-rc5qd5eY5jpnJ-ZztVb4qk9nQgexsq2fcJQHb20bWlSispBBIRczbVWuhwVgzUU39sk9TIFDu9RX88E178FMh1rB9FGwWngppPTpTmGeGBiFGkmfVDLXgad7zmhBpDZt2tLAT95piZxQLCrNPCmFEOaVp81v48inXwL7I46li2ymP9rR1cK4fEIhaIFzf-GRaoN0iQll2RVbUID-D99r3zPE5tUKuysJhScLeWlMK4RNvJk-75OWFRCMMFfyAogx9eBJtTcmaijhhyUAaL-qoiDu8hiAru4t9iVj4n1LPZK0QCSFEdrdGP0QBB4BJdA06EMSDGm1z1vMWTo9_hTHQfJoXhlhVbY_MJlyCJyZoOpgr5t5j5RqV08mLbkGDT28mY-jlv6s8L6gpaYvmUXfzzjJQkw9TgxzYoUsV5JKMnJ1ieOGPjkt1rv9nh9W1kX8tQV8VMDqcW2AZZ7df6t6PMriGnTkulTDKIoeEWE6QjgeG_DI0ufOESEFTmudy6-Ic53dBhn6Dbu2JuJQmmNrk34qVyQNgDSrdXfYU1wGo563R4-RDtS6fMA1WwKuCv1cbDjvBZLbEqHk1VRzlt0bVxb3uWuFZLpxJdYxQ8jsbxnDlo77DrHk-PUkEG61s_w-cWbGVvkKc_ai8WDXSBbmrU4R9pMvpqjzXqxvYJWMs-rXCXS4MsH2ambROUkzUhJwX1cjXPR4O2C6_14ACRJ7MuMO26f9ffpogYJsKjHHu7plwP9umFqc8PfWiwdmPuTURi6rWrPJlsJI9CvF1o5An6dDdoqftNQ1OBYvXGePlK6PgP4f-vL_B7-yZQmMTii-T_gx1N-8BL-CKcu4IaAUeJTcucnki7vDclELXHLbhWJiH_SQQO7pTd2fknX1EjJ_8kQkszzwgkj0NemOExY2YxQE6TQhlLoNkSL5zIFbUIJBlS8OBFHAlEfXb7N01qjKjV0BHjAvj8grYpSkWyD8l67lKlPWYTOGCe4ByXormHD0UlLE83FZMr6TA08AM3iJacyW7Bw60coJyUgunrZ0ZDaic1HvQ2vjST6XKTVjYsb1Zjy326kY8GGpNegXR7Pispmqdl3DW8m-f1TPnxl0udmc_onyc_5gO4HNwoFcqGGQk9JPS-6TTOZAmp8qOCosDnBRG8LxVjZq2SbdSmrElKAzXFWeNEQe5pjjCvvgGgyHJB8dZHZ723npm3EgASoJdXMtZWFzdC0yMPcQ.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/pt/9/98/Rede_Fam%C3%ADlia.png", RF TV
 https://tv03.zas.media:1936/rftv/rftv/chunks.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://static.tvgazeta.com.br/uploads/2021/10/logo-tv-gazeta.png", TV Gazeta
@@ -93,6 +93,8 @@ https://netdiario.brasilstream.com.br/hls/netdiario/index.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO", TV MARAJOARA
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/chunklist_w1791564171.m3u8
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", NBT
 https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8?hls_ctx=5k87946h
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", NOSSA TV
@@ -100,7 +102,7 @@ https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://static.wixstatic.com/media/9b4759_4a494773a5914945af097227232a39d4~mv2.png/v1/fill/w_349,h_281,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/vivaxtv%20original%20branco.png", VIVAX TV
 https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="http://tvmaxrio.com/wp-content/uploads/2019/06/LOGO_TVMAX_FUNDO-VERMELHO.png", TV MAX
-https://video09.logicahost.com.br/tvmax/tvmax/playlist.m3u8
+https://video09.logicahost.com.br/tvmax/tvmax/main_stream.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://www.gruporedeamazonica.com.br/files/amazonsat/AMAZON-SAT-01.png", AMAZON SAT
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TV SHOW
@@ -113,10 +115,8 @@ https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/chunks.m3u8
 https://pop2.uniquetv.com.br/hls/uniquetv.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://tvfloridausa.com/wp-content/uploads/2022/05/LOGO-SITE-NEW-BRANCA.png", TV FLORIDA
 https://srv6.zcast.com.br/tvfloridausa/tvfloridausa/playlist.m3u8
-#EXTINF:0 type="stream" group="TV AO VIVO" logo="" aspect-ratio="16:9", VRT CHANNEL
-https://cdn-origin.smartplay.pe/soultv-vrtchannel/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TVT
-https://pb-k6qlbl6pc1xqh.akamaized.net/TVTNews.m3u8
+#EXTINF:0 type="stream" group="TV AO VIVO" logo="" aspect-ratio="16:9", NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", CANAL EDUCAÇÃO
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:0 type="stream" group="TV AO VIVO" logo="https://loga.net.br/wp-content/uploads/2020/03/196_Cinebrasil-TV-SD.png", CINE BRASIL
@@ -133,12 +133,12 @@ https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 https://app.tvufop.com.br/hls/tvufop.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", URBAN TRAVEL
 http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
-#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Logotipo_do_Modo_Viagem.svg/1200px-Logotipo_do_Modo_Viagem.svg.png", MODO VIAGEM
-http://143.14.178.40:7777/Modo_Viagem_HD/index.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TV SENADO
 http://168.205.87.198:8555/live/1355/123456/297.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://listaiptv.gratis/logos/imagens/zoom.png", TV ZOOM
 https://cdn.live.br1.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+#EXTINF:0 type="stream" group-title="TV AO VIVO" logo="", TVT
+https://pb-k6qlbl6pc1xqh.akamaized.net/TVTNews.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://listaiptv.gratis/logos/imagens/recnews.png", RECORD NEWS
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:0 type="stream" group-title="TV AO VIVO" logo="https://static.clubsrv.me/logos/canais/globonews.png", GLOBO NEWS
